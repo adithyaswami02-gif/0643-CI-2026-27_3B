@@ -1,0 +1,12 @@
+,dtype,missing_count,non_null_unique_values
+update_year,int32,0,9
+update_month,int32,0,12
+update_weekday,str,0,7
+days_since_update_at_snapshot,int64,0,1377
+log1p_reviews,Float64,0,6001
+log1p_installs_lower_bound,Float64,0,20
+reviews_per_1000_install_lower_bound,float64,15,6295
+is_paid,Int64,1,2
+size_not_reported,int8,0,2
+genre_count,int64,0,2
+rating_band,category,1465,4

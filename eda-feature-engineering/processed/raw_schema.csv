@@ -1,0 +1,14 @@
+,dtype,non_null,missing,distinct_non_null
+App,str,10841,0,9660
+Category,str,10841,0,34
+Rating,float64,9367,1474,40
+Reviews,str,10841,0,6002
+Size,str,10841,0,462
+Installs,str,10841,0,22
+Type,str,10840,1,3
+Price,str,10841,0,93
+Content Rating,str,10840,1,6
+Genres,str,10841,0,120
+Last Updated,str,10841,0,1378
+Current Ver,str,10833,8,2832
+Android Ver,str,10838,3,33
